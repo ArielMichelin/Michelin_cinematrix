@@ -1,6 +1,8 @@
 #include <stdio.h>
 
 int main(void) {
-    printf("Hello, World!\n");
+    char a[]="i topi non avevano nipoti";
+    char b=&a;
+    char c
     return 0;
 }
